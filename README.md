@@ -19,3 +19,11 @@ Experimental repo for an SCPI device emulation using **Raspberry Pi Pico** + **m
 
 [
 `c103` tag](https://github.com/K4zuki/pipico-micropython-scpi/releases/tag/c103) is old but stable version with API document PDF prepared.
+
+# PCB design
+
+Check `pcb` folder for a simple board design.
+
+![PCB schematic](pcb/micro-scpi/micro-scpi.svg)
+
+![Example layout](pcb/micro-scpi/micro-scpi.png)
