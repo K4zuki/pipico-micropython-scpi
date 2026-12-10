@@ -682,7 +682,7 @@
         "uuid": "1ee47dbb-2254-4ae5-9c9a-7e1955ca6995"
       }
     ],
-    "used_designators": "A1-2,#PWR1-14,D1-2,J1-6,R1-2,JP1-2,SW1,TP1-4",
+    "used_designators": "A1-2,#PWR1-14,D1-3,J1-6,R1-2,JP1-2,SW1,TP1-4",
     "variants": []
   },
   "sheets": [
