@@ -1,1 +1,1 @@
-from MicroScpiDevice import *
+from .MicroScpiDevice import *
